@@ -1,3 +1,1 @@
-print('first commit')
-
-print('second commit')
+print('first commi')
